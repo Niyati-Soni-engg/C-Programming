@@ -11,7 +11,7 @@ My C programming practice and learning journey.
 - Chapter 10 - File Handling
 - Chapter 11 - Dynamic Memory Allocation
 ## 🎮 Projects
-- [Number Guessing Game](C%20First%20Project/)
-- [Snake Water Gun Game](C%20Second%20Project/)
+- [Number Guessing Game](c%20first%20project/)
+- [Snake Water Gun Game](c%20second%20project/)
 ## 🎯 Goal
 To strengthen my programming fundamentals through practice and projects.
